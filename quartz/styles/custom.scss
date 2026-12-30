@@ -1,3 +1,54 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+body {
+    background-image: url("static/bg.webp");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+#quartz-body p,
+#quartz-body footer a,
+.markdown-rendered{
+    font-size: 1.2rem;
+}
+
+#quartz-body .page-title {
+    font-family: "Fleur De Leah", cursive;
+    font-size: 2.1rem;
+}
+
+.page,
+#quartz-body {
+    background: color-mix(in srgb, var(--light) 100%, transparent);
+}
+
+.page {
+    margin-top: 1.5em;
+    margin-bottom: 1.5em;
+    border: 2px solid var(--dark);
+}
+
+.nav-folder span,
+.toc {
+    font-size: 1.1rem;
+}
+
+/* ---- heading sizes */
+
+#quartz-body h2 { font-size: 1.2rem; }
+#quartz-body h3 { font-size: 1.2rem; }
+
+.markdown-rendered h1 { font-size: 2.2rem !important; }
+.markdown-rendered h2 { font-size: 2rem !important; }
+.markdown-rendered h3 { font-size: 1.8rem !important; }
+.markdown-rendered h4 { font-size: 1.6rem !important; }
+.markdown-rendered h5 { font-size: 1.4rem !important; }
+.markdown-rendered h6 { font-size: 1.2rem !important; }
+
+.article-title {
+    font-size: 2.2rem;
+}
